@@ -1,0 +1,46 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "5f58c190-e470-11ef-9a4b-6ffbdad9249e",
+  "appTemplate": {
+    "appThemeId": "custom",
+    "pageCodeFolders": {
+      "object": {
+        "page2": {
+          "array": []
+        },
+        "page3": {
+          "array": []
+        },
+        "page5": {
+          "array": []
+        },
+        "page6": {
+          "array": []
+        },
+        "Home2": {
+          "array": []
+        },
+        "Home3": {
+          "array": []
+        },
+        "Charts": {
+          "array": []
+        },
+        "Home": {
+          "array": []
+        },
+        "DataHub": {
+          "array": []
+        },
+        "Rookies": {
+          "array": []
+        }
+      }
+    },
+    "rootScreen": "Home",
+    "appThemeName": "Custom app theme",
+    "version": "3.267.0",
+    "experimentalDataTabEnabled": true
+  }
+}
